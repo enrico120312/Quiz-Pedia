@@ -60,7 +60,7 @@ const questions = [
   {
     id: 8,
     pergunta: "Qual é a capital da Austrália?",
-    alternativas: ["Sydney", "Melbourne", "Canberra", "Perth"],
+    alternativas: ["Sydney", "Melbourne", "Camberra", "Perth"],
     respostaCorreta: 2,
     categoria: "Geografia",
     dificuldade: "Difícil",
@@ -79,6 +79,14 @@ const questions = [
     alternativas: ["Apollo 11", "Sputnik 1", "Explorer 1", "Voyager 1"],
     respostaCorreta: 1,
     categoria: "História",
+    dificuldade: "Difícil",
+  },
+  {
+    id: 11,
+    pergunta: "em qual ano occorreu a última crise econômica mundial? ",
+    alternativas: ["1929", "1973", "2019", "2008"],
+    respostaCorreta: 3,
+    categoria: "história",
     dificuldade: "Difícil",
   },
 ];
