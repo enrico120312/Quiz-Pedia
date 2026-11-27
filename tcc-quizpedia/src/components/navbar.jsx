@@ -49,9 +49,6 @@ export default function Navbar() {
           <a href="/" style={linkStyle}>Início</a>
           <a href="/quizzes" style={linkStyle}>Quizzes</a>
           <a href="/sobre" style={linkStyle}>Sobre nós</a>
-          <a href="/contato" style={linkStyle}>Contato</a>
-          <a href="/privacidade" style={linkStyle}>Privacidade</a>
-          <a href="/termos" style={linkStyle}>Termos de uso</a>
         </div>
 
       </nav>
