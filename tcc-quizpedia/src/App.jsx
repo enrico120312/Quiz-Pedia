@@ -8,9 +8,9 @@ function App() {
     <>
       {/* Seu conteúdo */}
       <Navbar/>
+      <SobreNos />
       <Hero/>
       <Footer />
-      <SobreNos />
     </>
   );
 }

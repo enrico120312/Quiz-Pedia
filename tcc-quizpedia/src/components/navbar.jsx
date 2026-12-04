@@ -33,9 +33,7 @@ export default function Navbar() {
         {/* LOGO E SLOGAN */}
         <div style={{ display: "flex", alignItems: "center", gap: "15px" }}>
           <a href="/" style={{ textDecoration: "none" }}>
-            <h2 style={{ color: "#9b7bff", margin: 0, fontSize: "24px" }}>
-              🧠 QuizPedia
-            </h2>
+            <img src="../assets/logo-png.png" alt="Logo Quiz-pedia" />
           </a>
         </div>
 
