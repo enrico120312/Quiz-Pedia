@@ -380,7 +380,75 @@ const trilhasDeQuiz = {
       },
     ],
   },
+<<<<<<< HEAD
+  {
+    id: 4,
+    pergunta: "Qual é o país com a maior extensão territorial do mundo?",
+    alternativas: ["Canadá", "China", "Estados Unidos", "Rússia"],
+    respostaCorreta: 3,
+    categoria: "Geografia",
+    dificuldade: "Fácil",
+  },
+  {
+    id: 5,
+    pergunta: "Quem pintou a obra 'A Noite Estrelada'?",
+    alternativas: ["Pablo Picasso", "Vincent van Gogh", "Claude Monet", "Leonardo da Vinci"],
+    respostaCorreta: 1,
+    categoria: "Artes",
+    dificuldade: "Médio",
+  },
+  {
+    id: 6,
+    pergunta: "Qual elemento químico possui o símbolo 'Au' na tabela periódica?",
+    alternativas: ["Prata", "Alumínio", "Ouro", "Argônio"],
+    respostaCorreta: 2,
+    categoria: "Ciência",
+    dificuldade: "Médio",
+  },
+  {
+    id: 7,
+    pergunta: "No React, qual hook é utilizado para lidar com efeitos colaterais em componentes funcionais?",
+    alternativas: ["useState", "useContext", "useEffect", "useReducer"],
+    respostaCorreta: 2,
+    categoria: "Tecnologia",
+    dificuldade: "Médio",
+  },
+  {
+    id: 8,
+    pergunta: "Qual é a capital da Austrália?",
+    alternativas: ["Sydney", "Melbourne", "Camberra", "Perth"],
+    respostaCorreta: 2,
+    categoria: "Geografia",
+    dificuldade: "Difícil",
+  },
+  {
+    id: 9,
+    pergunta: "Quem escreveu o clássico livro 'Dom Quixote'?",
+    alternativas: ["Miguel de Cervantes", "William Shakespeare", "Machado de Assis", "Gabriel García Márquez"],
+    respostaCorreta: 0,
+    categoria: "Literatura",
+    dificuldade: "Médio",
+  },
+  {
+    id: 10,
+    pergunta: "Qual foi o primeiro satélite artificial lançado ao espaço pela humanidade?",
+    alternativas: ["Apollo 11", "Sputnik 1", "Explorer 1", "Voyager 1"],
+    respostaCorreta: 1,
+    categoria: "História",
+    dificuldade: "Difícil",
+  },
+  {
+    id: 11,
+    pergunta: "em qual ano occorreu a última crise econômica mundial? ",
+    alternativas: ["1929", "1973", "2019", "2008"],
+    respostaCorreta: 3,
+    categoria: "história",
+    dificuldade: "Difícil",
+  },
+];
+=======
 };
+>>>>>>> 10aeee195e1575613843f7fd1d7fb05968b7fd02
 
 const BoltIcon = () => (
   <svg style={{ width: "14px", height: "14px", flexShrink: 0 }} viewBox="0 0 24 24" fill="#f59e0b">

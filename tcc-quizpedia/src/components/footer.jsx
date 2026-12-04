@@ -1,4 +1,3 @@
-
 import React from "react";
 
 function Footer() {
@@ -19,7 +18,7 @@ function Footer() {
         paddingBottom: "35px"
       }}>
 
-        <div style={{ maxWidth: "300px" }}>
+        <div style={{ maxWidth: "400px" }}>
           <h2 style={{ color: "#9b7bff" }}>
             🧠 QuizPedia
           </h2>
@@ -64,4 +63,3 @@ const linkStyle = {
 };
 
 export default Footer;
-
