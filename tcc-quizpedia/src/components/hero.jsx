@@ -3,8 +3,8 @@ import React, { useState, useEffect } from "react";
 // Definição dos 3 questionários (trilhas de perguntas separadas)
 const trilhasDeQuiz = {
   tecnologia: {
-    titulo: "Tecnologia & Ciência",
-    descricao: "Perguntas sobre programação, tecnologia moderna e fatos científicos.",
+    titulo: "Geek",
+    descricao: "Perguntas sobre o universo geek sobre jogos.",
     questions: [
       {
         id: 1,
@@ -33,8 +33,8 @@ const trilhasDeQuiz = {
     ],
   },
   historia: {
-    titulo: "História & Geografia",
-    descricao: "Desafie-se com fatos históricos marcantes e geografia mundial.",
+    titulo: "Conhecimentos Gerais",
+    descricao: "Questões sobre diversos temas.",
     questions: [
       {
         id: 1,
@@ -63,8 +63,8 @@ const trilhasDeQuiz = {
     ],
   },
   cultura: {
-    titulo: "Cultura & Artes",
-    descricao: "Teste seus conhecimentos sobre literatura, pinturas e grandes obras.",
+    titulo: "História",
+    descricao: "Acontecimentos e outras curiosidades históricas.",
     questions: [
       {
         id: 1,
