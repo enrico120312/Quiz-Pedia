@@ -1,4 +1,3 @@
-
 import React from "react";
 
 function Footer() {
@@ -69,4 +68,3 @@ const linkStyle = {
 };
 
 export default Footer;
-
