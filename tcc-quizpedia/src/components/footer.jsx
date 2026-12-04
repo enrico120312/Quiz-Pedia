@@ -29,18 +29,13 @@ function Footer() {
         </div>
 
         <div>
-          <h3 style={{ color: "#9b7bff" }}>Navegação</h3>
+          <h3 style={{ color: "#f7062e" }}>Navegação</h3>
           <p><a href="/" style={linkStyle}>Início</a></p>
           <p><a href="/quizzes" style={linkStyle}>Quizzes</a></p>
           <p><a href="/sobre" style={linkStyle}>Sobre nós</a></p>
         </div>
 
-        <div>
-          <h3 style={{ color: "#9b7bff" }}>Ajuda</h3>
-          <p><a href="/contato" style={linkStyle}>Contato</a></p>
-          <p><a href="/privacidade" style={linkStyle}>Privacidade</a></p>
-          <p><a href="/termos" style={linkStyle}>Termos de uso</a></p>
-        </div>
+        
 
       </div>
 
