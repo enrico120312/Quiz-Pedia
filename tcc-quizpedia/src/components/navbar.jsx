@@ -1,5 +1,5 @@
-
 import React from "react";
+import logo from "../assets/logo-png.png";
 
 const linkStyle = {
   color: "#aaaabe",
@@ -11,13 +11,16 @@ const linkStyle = {
 
 export default function Navbar() {
   return (
-    <header style={{
+    <header id="inicio" style={{
       width: "100%",
       backgroundColor: "#11111f",
       padding: "15px 5%",
       boxSizing: "border-box",
       fontFamily: "Arial, sans-serif",
-      borderBottom: "1px solid #303047"
+      borderBottom: "1px solid #303047",
+      position: "sticky",
+      top: 0,
+      zIndex: 1000
     }}>
 
       <nav style={{
@@ -32,8 +35,8 @@ export default function Navbar() {
 
         {/* LOGO E SLOGAN */}
         <div style={{ display: "flex", alignItems: "center", gap: "15px" }}>
-          <a href="/" style={{ textDecoration: "none" }}>
-            <img src="../assets/logo-png.png" alt="Logo Quiz-pedia" />
+          <a href="#inicio" style={{ textDecoration: "none" }}>
+           <img src={logo} alt="Logo QuizPedia" style={{ width: "220px",  borderRadius: "50%" }} />
           </a>
         </div>
 
@@ -44,9 +47,9 @@ export default function Navbar() {
           alignItems: "center",
           gap: "25px"
         }}>
-          <a href="/" style={linkStyle}>Início</a>
-          <a href="/quizzes" style={linkStyle}>Quizzes</a>
-          <a href="/sobre" style={linkStyle}>Sobre nós</a>
+          <a href="#inicio" style={linkStyle}>Início</a>
+          <a href="#quizzes" style={linkStyle}>Quizzes</a>
+          <a href="#sobre-nos" style={linkStyle}>Sobre nós</a>
         </div>
 
       </nav>

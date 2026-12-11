@@ -1,10 +1,10 @@
-
+import hero from "../../assets/logo-somente-png.png";
 import React from "react";
 import "./SobreNos.css";
 
 function SobreNos() {
     return (
-        <main className="sobre-container">
+        <main id="sobre-nos" className="sobre-container">
 
             {/* Apresentação */}
             <section className="sobre-hero">
@@ -12,6 +12,8 @@ function SobreNos() {
 
                 <h1>
                     Conhecimento é poder.
+                    <br />
+                    <br />
                     <span> Aprender pode ser divertido!</span>
                 </h1>
 
@@ -43,9 +45,8 @@ function SobreNos() {
                     </p>
                 </div>
 
-                <div className="sobre-icon">
-                    🧠
-                </div>
+               <img src="../src/assests/logo-somente-png.png" alt="" />
+               <img src={hero} alt="Imagem sobre o QuizPedia" />
             </section>
 
             {/* Missão */}

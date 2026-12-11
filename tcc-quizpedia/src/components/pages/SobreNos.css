@@ -26,6 +26,7 @@
     font-size: 42px;
     font-weight: 800;
     margin-bottom: 20px;
+    color:#8982e0
 }
 
 .sobre-hero h1 span {
@@ -62,6 +63,7 @@
 .sobre-heading h2 {
     font-size: 30px;
     margin-bottom: 20px;
+    color: #6962d6;
 }
 
 .sobre-texto p {

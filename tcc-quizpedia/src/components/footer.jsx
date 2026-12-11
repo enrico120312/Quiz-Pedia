@@ -12,7 +12,7 @@ function Footer() {
 
       <div style={{
         display: "flex",
-        justifyContent: "space-between",
+        justifyContent: "center",
         flexWrap: "wrap",
         gap: "35px",
         paddingBottom: "35px"
@@ -28,12 +28,7 @@ function Footer() {
           </p>
         </div>
 
-        <div>
-          <h3 style={{ color: "#f7062e" }}>Navegação</h3>
-          <p><a href="/" style={linkStyle}>Início</a></p>
-          <p><a href="/quizzes" style={linkStyle}>Quizzes</a></p>
-          <p><a href="/sobre" style={linkStyle}>Sobre nós</a></p>
-        </div>
+        
 
         
 

@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import hero from "../assets/logo-somente-png.png";
 
 // Definição dos 3 questionários (trilhas de perguntas separadas)
 const trilhasDeQuiz = {
@@ -412,15 +413,7 @@ function TopNavbar({ onVoltarInicio }) {
         onClick={onVoltarInicio}
         style={{ display: "flex", alignItems: "center", gap: "10px", background: "transparent", border: "none", padding: 0, cursor: "pointer", textAlign: "left" }}
       >
-        <img src="/logo.png" alt="Logo QuizPedia" style={{ height: "42px", width: "auto", borderRadius: "8px", objectFit: "contain" }} />
-        <div>
-          <span style={{ display: "block", fontSize: "16px", fontWeight: 800, color: "#0f172a", lineHeight: 1.1 }}>
-            Quiz<span style={{ color: "#4f46e5" }}>Pedia</span>
-          </span>
-          <span style={{ display: "block", fontSize: "11px", color: "#64748b", marginTop: "2px" }}>
-            Conhecimento Interativo
-          </span>
-        </div>
+      
       </button>
     </nav>
   );
@@ -435,14 +428,12 @@ function TelaInicial({ onSelecionarQuiz }) {
       <div style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center" }}>
         <div style={{ width: "100%", maxWidth: "680px", backgroundColor: "#ffffff", borderRadius: "20px", border: "1px solid #e2e8f0", padding: "32px 28px", textAlign: "center", boxShadow: "0 1px 3px rgba(0,0,0,0.03)" }}>
           <img
-            src="/logo.png"
-            alt="QuizPedia Cérebro do Conhecimento"
-            style={{ width: "130px", height: "auto", borderRadius: "14px", margin: "0 auto 14px", display: "block", objectFit: "contain" }}
-          />
+  src={hero}
+  alt="Logo QuizPedia"
+  className="hero-logo" style={{ width: "80px", height: "80px", borderRadius: "12px", objectFit: "cover" }}
+/>
 
-          <span style={{ display: "inline-block", padding: "4px 12px", borderRadius: "999px", backgroundColor: "#eef2ff", border: "1px solid #e0e7ff", color: "#4f46e5", fontWeight: 600, fontSize: "12px", marginBottom: "12px" }}>
-            Trilhas de Conhecimento
-          </span>
+       
 
           <h1 style={{ fontSize: "24px", fontWeight: 800, color: "#0f172a", marginBottom: "8px", lineHeight: 1.2 }}>
             Escolha um Questionário
@@ -755,7 +746,7 @@ export function Hero() {
   const [questoesAtuais, setQuestoesAtuais] = useState(null);
 
   return (
-    <div style={{ minHeight: "100vh", backgroundColor: "#f8fafc", fontFamily: "system-ui, -apple-system, sans-serif" }}>
+    <div id="quizzes" style={{ minHeight: "100vh", backgroundColor: "#f8fafc", fontFamily: "system-ui, -apple-system, sans-serif", scrollMarginTop: "20px" }}>
       {!questoesAtuais ? (
         <TelaInicial onSelecionarQuiz={(perguntasSelecionadas) => setQuestoesAtuais(perguntasSelecionadas)} />
       ) : (

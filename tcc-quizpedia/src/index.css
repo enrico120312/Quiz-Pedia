@@ -54,6 +54,16 @@ body {
   margin: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+#inicio,
+#sobre-nos,
+#quizzes {
+  scroll-margin-top: 20px;
+}
+
 #root {
   width: 2000px;
   max-width: 100%;
