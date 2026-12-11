@@ -1,0 +1,13 @@
+.site-footer {
+  box-sizing: border-box;
+}
+
+@media (max-width: 480px) {
+  .site-footer {
+    padding: 35px 16px 20px !important;
+  }
+
+  .site-footer__content {
+    padding-bottom: 25px !important;
+  }
+}

@@ -422,7 +422,7 @@ function TopNavbar({ onVoltarInicio }) {
 // Tela Inicial com os 3 cards de seleção de questionários
 function TelaInicial({ onSelecionarQuiz }) {
   return (
-    <div style={{ minHeight: "100vh", backgroundColor: "#f8fafc", display: "flex", flexDirection: "column", padding: "0 16px 32px" }}>
+    <div className="quiz-screen" style={{ minHeight: "100vh", backgroundColor: "#f8fafc", display: "flex", flexDirection: "column", padding: "0 16px 32px" }}>
       <TopNavbar onVoltarInicio={() => {}} />
 
       <div style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center" }}>

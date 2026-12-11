@@ -1,8 +1,9 @@
 import React from "react";
+import "./footer.css";
 
 function Footer() {
   return (
-    <footer style={{
+    <footer className="site-footer" style={{
       backgroundColor: "#11111f",
       color: "#fff",
       padding: "45px 8% 20px",
@@ -10,7 +11,7 @@ function Footer() {
       fontFamily: "Arial, sans-serif"
     }}>
 
-      <div style={{
+      <div className="site-footer__content" style={{
         display: "flex",
         justifyContent: "center",
         flexWrap: "wrap",
